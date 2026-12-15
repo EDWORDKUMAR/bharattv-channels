@@ -68,11 +68,11 @@ BAD_DOMAINS = [
     '103.151.60.162',
     '103.167.255.18',
     '103.178.78.151',
-    '103.175.73.12:8080',
     '103.135.253.32',
     'gpcdn.net/live/sub_hd_abr',
     'ml-pull-dvc-myco.io',
-    'dinesh29.com.np'
+    'dinesh29.com.np',
+    'sb.err.ee'
 ]
 
 # Verified curated seeds prioritized first when alive
@@ -346,20 +346,235 @@ CORE_SEEDS = [
         "urls": [
             "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavPlus.m3u8"
         ]
+    },
+    {
+        "name": "&TV",
+        "category": "Entertainment",
+        "language": "Hindi",
+        "tier": "PAID",
+        "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SYMANDTV/images/LOGO_HD/LOGO_HD_image.png",
+        "urls": [
+            "https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8"
+        ]
+    },
+    {
+        "name": "Zee Cinema HD",
+        "category": "Movies",
+        "language": "Hindi",
+        "tier": "PAID",
+        "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_CINEMA/images/LOGO_HD/LOGO_HD_image.png",
+        "urls": [
+            "https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8"
+        ]
+    },
+    {
+        "name": "Zee Action",
+        "category": "Movies",
+        "language": "Hindi",
+        "tier": "PAID",
+        "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_ACTION/images/LOGO_HD/image.png",
+        "urls": [
+            "http://107.167.16.138/zeeaction/index.m3u8?token=test",
+            "http://103.175.73.12:8080/live/270/270_0.m3u8"
+        ]
+    },
+    {
+        "name": "Anmol Cinema",
+        "category": "Movies",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ZEE_ANMOL_CINEMA/images/LOGO_HD/image.png",
+        "urls": [
+            "http://103.175.73.12:8080/live/271/271_0.m3u8"
+        ]
+    },
+    {
+        "name": "Anmol Cinema 2",
+        "category": "Movies",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "http://103.175.73.12:8080/live/257/257_0.m3u8"
+        ]
+    },
+    {
+        "name": "Zee Cine Classic",
+        "category": "Movies",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://amg00862-amg00862c8-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c8-amgplt0173/playlist.m3u8"
+        ]
+    },
+    {
+        "name": "Zee South Flix",
+        "category": "Movies",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8"
+        ]
+    },
+    {
+        "name": "Star Gold Select",
+        "category": "Movies",
+        "language": "Hindi",
+        "tier": "PAID",
+        "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_GOLD_SELECT/images/LOGO_HD/image.png",
+        "urls": [
+            "https://livetv.shamon-cable.net:8443/StarGoldSelect/index.m3u8"
+        ]
+    },
+    {
+        "name": "Star Sports 2 HD",
+        "category": "Sports",
+        "language": "English",
+        "tier": "PAID",
+        "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_STAR_SPORTS_2/images/LOGO_HD/image.png",
+        "urls": [
+            "http://38.96.178.205/STARSPORTS2/index.m3u8"
+        ]
+    },
+    {
+        "name": "Star Sports Khel",
+        "category": "Sports",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "http://103.175.73.12:8080/live/151/151_0.m3u8"
+        ]
+    },
+    {
+        "name": "Cricket Gold",
+        "category": "Sports",
+        "language": "English",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://streams2.sofast.tv/ptnr-yupptv/title-cricketgold/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b2048bb8-1686-4432-aa50-647245383e0c/manifest.m3u8"
+        ]
+    },
+    {
+        "name": "Kabaddi 24x7",
+        "category": "Sports",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://samitaorigin.tangotv.in/KABADDI24X7/SAMITAORIGIN/index.m3u8"
+        ]
+    },
+    {
+        "name": "CBS Sports HQ",
+        "category": "Sports",
+        "language": "English",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://jmp2.uk/plu-5e9f2c05172a0f0007db4786.m3u8"
+        ]
+    },
+    {
+        "name": "CBS Sports Golazo Network",
+        "category": "Sports",
+        "language": "English",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8"
+        ]
+    },
+    {
+        "name": "Bellator MMA",
+        "category": "Sports",
+        "language": "English",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8"
+        ]
+    },
+    {
+        "name": "DAZN Combat",
+        "category": "Sports",
+        "language": "English",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8"
+        ]
+    },
+    {
+        "name": "ACC Digital Network",
+        "category": "Sports",
+        "language": "English",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://raycom-accdn-firetv.amagi.tv/playlist.m3u8"
+        ]
+    },
+    {
+        "name": "Tolly TV",
+        "category": "Movies",
+        "language": "Telugu",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8"
+        ]
+    },
+    {
+        "name": "Studio One +",
+        "category": "Movies",
+        "language": "Telugu",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://cdn.pishow.tv/ott/live/276/master.m3u8",
+            "https://mumt04.tangotv.in/m18aqlK4STUDIOONEPLUS/index.m3u8"
+        ]
+    },
+    {
+        "name": "Mango Mobile TV",
+        "category": "Entertainment",
+        "language": "Telugu",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/playlist.m3u8"
+        ]
+    },
+    {
+        "name": "Sun Gemini",
+        "category": "Entertainment",
+        "language": "Telugu",
+        "tier": "PAID",
+        "logo_url": "",
+        "urls": [
+            "http://ptuf.ridsys.in/riptv/live/GEMINI_TV/index.m3u8"
+        ]
     }
 ]
 
 TOP_PRIORITY_BRANDS = [
-    # Movies
-    "goldmines", "zee cinema", "sony max", "star gold", "colors cineplex",
-    "b4u movies", "shemaroo movies", "bhojpuri cinema", "b4u kadak", "manoranjan movies",
-    "manoranjan grand", "sony pix", "star gold 2", "sony max 2", "zee action", "zee classic",
-    "zee bollywood", "zee anmol cinema", "shemaroo classic", "dhinchaak", "cinema tv",
+    # Movies (keep flagship Zee, Sony, Star, Goldmines together cleanly ahead of regional/other movies)
+    "goldmines", "zee cinema", "zee action", "zee cine classic", "zee classic",
+    "zee bollywood", "anmol cinema", "zee anmol cinema", "zee south flix",
+    "sony max", "sony max 2", "star gold", "star gold select", "star gold 2",
+    "colors cineplex", "b4u movies", "shemaroo movies", "shemaroo josh",
+    "b4u kadak", "bhojpuri cinema", "manoranjan movies", "manoranjan grand",
+    "sony pix", "shemaroo classic", "dhinchaak", "cinema tv",
     "maha movie", "movie plus", "enterr10 movies", "bflix", "pitaara", "shubh cinema",
     # Sports
     "sony sports ten 3", "sony sports ten 1", "sony sports ten 2", "sony sports ten 5",
     "sony sports ten 4", "sony sports", "dd sports", "star sports", "sports18",
-    "willow sports", "eurosport", "cricket gold", "kabaddi 24x7",
+    "willow sports", "cricket gold", "kabaddi 24x7", "cbs sports", "dazn combat",
+    "bellator mma", "espn", "eurosport", "acc digital network",
     # Entertainment
     "sony sab", "colors hd", "colors", "star plus", "zee tv",
     "sony entertainment television", "set india", "sony tv", "&tv", "and tv",
@@ -394,9 +609,7 @@ FOREIGN_KEYWORDS = [
     'kenya', 'south africa', 'egypt', 'iran', 'iraq', 'pakistan', 'afghanistan',
     'bangladesh', 'nepal', 'sri lanka', 'rexdale', 'calgary', 'toronto',
     'london', 'europe', 'european', 'apac', 'mena', 'americas', 'latam',
-    'fifa', 'fifa+', 'sports first', 'goal tv', 'tennis channel', 'sportsgrid',
-    '5plus', '5stars', 'a spor', 'fight network', 'red bull tv', 'motorvision',
-    'mavtv', 'canal+', 'bein', 'sky sports', 'espn', 'fox sports'
+    '5plus', '5stars', 'a spor', 'canal+', 'estonia'
 ]
 
 REGIONAL_LANGS = [
@@ -555,7 +768,19 @@ def detect_language(name, raw_lang="Hindi"):
         return "Bengali"
     if any(k in n for k in ['tamil', 'sun tv', 'jaya', 'polimer', 'star vijay']):
         return "Tamil"
-    if any(k in n for k in ['telugu', 'etv', 'gemini', 'star maa']):
+    if any(k in n for k in [
+        'telugu', 'etv cinema', 'etv plus', 'etv comedy', 'etv josh', 'etv life',
+        'etv beats', 'etv music', 'etv news', 'etv andhra', 'etv telangana',
+        'etv abhiruchi', 'etv telugu', 'gemini', 'star maa', 'maa movies',
+        'maa gold', 'maa music', 'zee telugu', 'zee cinemalu', 'sakshi tv',
+        'abn andhra', 'tv5 news', 'v6 news', 'hmtv', '10 tv', '10tv', '99tv',
+        '9 plus news', 'brk news', 'big tv', 'cvr news', 'cvr health',
+        'cvr om spiritual', 'svbc', 'bhakthi tv', 'subhavaartha', 'studio one',
+        'studio yuva', 'tolly tv', 'vanitha tv', 'vissa tv', 'prime9', 't news',
+        'inews', 'saptagiri', 'yadagiri', 'mahaa news', 'mahaa max', 'mahaa bhakti',
+        'mango mobile', 'hindu dharmam', 'nireekshana', 'anjali tv', 'yupptv veda',
+        'chhaya chitram', 'pmc telugu', 'metro tv'
+    ]):
         return "Telugu"
     if any(k in n for k in ['kannada', 'udaya', 'colors kannada', 'suvarna']):
         return "Kannada"
@@ -570,6 +795,17 @@ def detect_language(name, raw_lang="Hindi"):
     if any(k in n for k in ['english', 'times now', 'cnn', 'bbc', 'wion', 'sony pix', 'willow']):
         return "English"
     return rl or "Hindi"
+
+
+ISO639_TO_LANG = {
+    "hin": "Hindi", "tel": "Telugu", "tam": "Tamil", "kan": "Kannada",
+    "mal": "Malayalam", "mar": "Marathi", "guj": "Gujarati", "ben": "Bengali",
+    "pan": "Punjabi", "ori": "Odia", "asm": "Assamese", "bho": "Bhojpuri",
+    "urd": "Urdu", "eng": "English", "raj": "Hindi", "mai": "Bhojpuri"
+}
+INDIAN_ISO_LANGS = {
+    "hin", "tel", "tam", "kan", "mal", "mar", "guj", "ben", "pan", "ori", "asm", "bho"
+}
 
 
 def is_channel_foreign(ch):
@@ -765,7 +1001,11 @@ def parse_m3u(m3u_text, default_lang="Hindi", is_global_category=False):
                     cur_id, cur_name, cur_logo, cur_group, cur_lang = '', '', '', '', default_lang
                     continue
                 if is_global_category and cur_id and FOREIGN_COUNTRY_ID_RE.search(cur_id):
-                    if not any(b in cur_name.lower() for b in TOP_PRIORITY_BRANDS):
+                    is_top_sport = any(sk in cur_name.lower() for sk in (
+                        'cricket', 'cbs sports', 'espn', 'bellator', 'dazn', 'eurosport',
+                        'willow', 'acc digital', 'fox sports', 'unbeaten', 'fifa'
+                    ))
+                    if not is_top_sport and not any(b in cur_name.lower() for b in TOP_PRIORITY_BRANDS):
                         cur_id, cur_name, cur_logo, cur_group, cur_lang = '', '', '', '', default_lang
                         continue
                 if not any(bad in stream_url.lower() for bad in BAD_DOMAINS):
@@ -811,15 +1051,20 @@ def fetch_iptv_org_api_items():
             logo_by_cid.setdefault(lg["channel"], lg["url"])
 
     feed_area_by_key = {}
+    feed_langs_by_key = {}
     for fd in fd_list:
         if isinstance(fd, dict) and fd.get("channel") and fd.get("id"):
-            feed_area_by_key[(fd["channel"], fd["id"])] = fd.get("broadcast_area") or []
+            k = (fd["channel"], fd["id"])
+            feed_area_by_key[k] = fd.get("broadcast_area") or []
+            feed_langs_by_key[k] = fd.get("languages") or []
 
+    all_ch_by_id = {}
     indian_ch = {}
     for c in ch_list:
         if not isinstance(c, dict) or c.get("is_nsfw") or not c.get("id"):
             continue
         cid = c["id"]
+        all_ch_by_id[cid] = c
         if c.get("country") == "IN" or cid.lower().endswith(".in"):
             indian_ch[cid] = c
 
@@ -829,29 +1074,37 @@ def fetch_iptv_org_api_items():
             continue
         cid = st.get("channel") or ""
         surl = (st.get("url") or "").strip()
-        if cid not in indian_ch or not surl:
+        if not cid or not surl:
             continue
         feed_id = st.get("feed") or ""
         area = feed_area_by_key.get((cid, feed_id), [])
-        if any("c/PK" in str(a) for a in area) or "pakistan" in feed_id.lower():
+        langs = feed_langs_by_key.get((cid, feed_id), [])
+        is_indian_area = any("c/IN" in str(a) for a in area)
+        is_indian_lang = any(l in INDIAN_ISO_LANGS for l in langs)
+        if cid not in indian_ch and not is_indian_area and not is_indian_lang:
             continue
-        meta = indian_ch[cid]
+        if any("c/PK" in str(a) for a in area) or "pakistan" in feed_id.lower() or ".pk@" in cid.lower():
+            continue
+        meta = indian_ch.get(cid) or all_ch_by_id.get(cid)
+        if not meta:
+            continue
         raw_name = meta.get("name") or st.get("title") or cid.split(".")[0]
         cleaned = clean_channel_name(raw_name)
         if not cleaned:
             continue
         cats = meta.get("categories") or []
         raw_group = cats[0] if cats else ""
+        mapped_lang = next((ISO639_TO_LANG[l] for l in langs if l in ISO639_TO_LANG), "Hindi")
         items.append({
             "raw_id": f"{cid}@{feed_id}" if feed_id else cid,
             "name": cleaned,
             "logo": logo_by_cid.get(cid, ""),
             "group": raw_group,
-            "lang": "Hindi",
+            "lang": mapped_lang,
             "url": surl,
         })
 
-    print(f"[*] Extracted {len(items)} Indian items from official iptv-org API.")
+    print(f"[*] Extracted {len(items)} Indian & regional items (country=IN + c/IN broadcast_area + regional langs) from iptv-org API.")
     return items, logo_by_cid
 
 
@@ -907,6 +1160,9 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
                 "urls": [item['url']]
             }
         else:
+            detected_lang = detect_language(item['name'], item['lang'])
+            if grouped[key].get("language") in ("", "Hindi") and detected_lang not in ("", "Hindi"):
+                grouped[key]["language"] = detected_lang
             if item['url'] not in grouped[key]["urls"] and len(grouped[key]["urls"]) < 6:
                 grouped[key]["urls"].append(item['url'])
             if best_logo and not grouped[key]["logo_url"]:
@@ -1096,5 +1352,5 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
 
 if __name__ == "__main__":
     start_time = time.time()
-    build_bharat_tv_channels(verify_streams=True, max_workers=40)
+    build_bharat_tv_channels(verify_streams=True, max_workers=50)
     print(f"[*] Completed in {time.time() - start_time:.2f} seconds.")

@@ -28,12 +28,14 @@ jobs:
 
       - name: Run Multi-Source Indian Channel Discovery & Deep HLS Verification
         run: |
-          if [ -f "channel_updater.py" ]; then
+          if [ -f ".github/workflows/channel_updater.py" ]; then
+            python .github/workflows/channel_updater.py
+          elif [ -f "channel_updater.py" ]; then
             python channel_updater.py
           elif [ -f "tools/channel_updater.py" ]; then
             python tools/channel_updater.py
           else
-            echo "Error: channel_updater.py not found in repository root or tools/"
+            echo "Error: channel_updater.py not found in .github/workflows/, repository root, or tools/"
             exit 1
           fi
 
@@ -45,7 +47,7 @@ jobs:
           import sys
           from pathlib import Path
 
-          for candidate in (Path('.'), Path('tools')):
+          for candidate in (Path('.github/workflows'), Path('.'), Path('tools')):
               if (candidate / 'channel_updater.py').is_file():
                   sys.path.insert(0, str(candidate))
                   break
