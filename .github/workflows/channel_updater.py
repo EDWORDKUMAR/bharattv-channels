@@ -23,10 +23,15 @@ HEADERS = {
     'Accept': '*/*'
 }
 
-# Indian curated & regional language playlists (all channels kept, PK spoofs excluded)
+# Indian curated & regional language playlists + FAST TV mirrors (all channels kept, PK spoofs excluded)
 INDIAN_PLAYLIST_SOURCES = [
     ("https://iptv-org.github.io/iptv/countries/in.m3u", "Hindi"),
     ("https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in.m3u", "Hindi"),
+    ("https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_doordarshan.m3u", "Hindi"),
+    ("https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_pishow.m3u", "Hindi"),
+    ("https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_samsung.m3u", "Hindi"),
+    ("https://raw.githubusercontent.com/iptv-org/iptv/master/streams/in_distro.m3u", "Hindi"),
+    ("https://raw.githubusercontent.com/BuddyChewChew/app-m3u-generator/main/playlists/samsungtvplus_in.m3u", "Hindi"),
     ("https://iptv-org.github.io/iptv/languages/hin.m3u", "Hindi"),
     ("https://iptv-org.github.io/iptv/languages/pan.m3u", "Punjabi"),
     ("https://iptv-org.github.io/iptv/languages/mar.m3u", "Marathi"),
@@ -40,6 +45,12 @@ INDIAN_PLAYLIST_SOURCES = [
     ("https://iptv-org.github.io/iptv/languages/asm.m3u", "Assamese"),
     ("https://iptv-org.github.io/iptv/languages/bho.m3u", "Bhojpuri"),
     ("https://iptv-org.github.io/iptv/languages/urd.m3u", "Urdu"),
+    ("https://iptv-org.github.io/iptv/subdivisions/in-ap.m3u", "Telugu"),
+    ("https://iptv-org.github.io/iptv/subdivisions/in-tn.m3u", "Tamil"),
+    ("https://iptv-org.github.io/iptv/subdivisions/in-kl.m3u", "Malayalam"),
+    ("https://iptv-org.github.io/iptv/subdivisions/in-ka.m3u", "Kannada"),
+    ("https://iptv-org.github.io/iptv/subdivisions/in-mh.m3u", "Marathi"),
+    ("https://iptv-org.github.io/iptv/subdivisions/in-dl.m3u", "Hindi"),
     ("https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_india.m3u8", "Hindi"),
     ("https://raw.githubusercontent.com/amazeyourself/m3u/main/tangotv.m3u", "Hindi"),
     ("https://raw.githubusercontent.com/deep2772/Hindi_Punjabi-iptv-playlist/refs/heads/main/Hindi_Punjabi_Merged.m3u", "Hindi"),
@@ -130,16 +141,6 @@ CORE_SEEDS = [
         "urls": [
             "https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8",
             "https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8"
-        ]
-    },
-    {
-        "name": "Sony SAB HD",
-        "category": "Entertainment",
-        "language": "Hindi",
-        "tier": "PAID",
-        "logo_url": "https://dtil.tmsimg.com/assets/s159099_ld_h15_ab.png?lock=720x540",
-        "urls": [
-            "http://38.96.178.205/SONYHD/index.m3u8"
         ]
     },
     {
@@ -558,6 +559,172 @@ CORE_SEEDS = [
         "urls": [
             "http://ptuf.ridsys.in/riptv/live/GEMINI_TV/index.m3u8"
         ]
+    },
+    {
+        "name": "UP Uncut 24x7",
+        "category": "News",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://live.upuncut24x7.com/upuncut/upuncut/index.m3u8"
+        ]
+    },
+    {
+        "name": "News Plus 24x7",
+        "category": "News",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://live.newsplus24x7.com/newsplus/newsplus/index.m3u8"
+        ]
+    },
+    {
+        "name": "NDTV 24x7",
+        "category": "News",
+        "language": "English",
+        "tier": "FTA",
+        "logo_url": "",
+        "urls": [
+            "https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8"
+        ]
+    },
+    {
+        "name": "The Lallantop",
+        "category": "Entertainment",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800002VK_20260623T013409SQUARE.png",
+        "urls": ["https://jmp2.uk/stvp-IN3800002VK"]
+    },
+    {
+        "name": "Hollywood Desi",
+        "category": "Movies",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3800010SH_20260623T015040SQUARE.png",
+        "urls": ["https://jmp2.uk/stvp-IN3800010SH"]
+    },
+    {
+        "name": "Pocket Films",
+        "category": "Movies",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png",
+        "urls": ["https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/e02a0ce5-6c42-4cca-bb53-e5cfecff74a9/0.m3u8"]
+    },
+    {
+        "name": "WedoTV Movies",
+        "category": "Movies",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN330000528_20260805T004052SQUARE.png",
+        "urls": ["https://jmp2.uk/stvp-IN330000528"]
+    },
+    {
+        "name": "ENT Live",
+        "category": "Entertainment",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN400000830_20260623T014807SQUARE.png",
+        "urls": ["https://jmp2.uk/stvp-IN400000830"]
+    },
+    {
+        "name": "News18 UP Uttarakhand",
+        "category": "News",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://i.imgur.com/nKwoe8n.png",
+        "urls": ["https://nw18live.cdn.jio.com/bpk-tv/News18_UP_Uttarakhand_NW18_MOB/output01/index.m3u8"]
+    },
+    {
+        "name": "India Daily 24x7",
+        "category": "News",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4000007M9_20260623T015101SQUARE.png",
+        "urls": ["https://jmp2.uk/stvp-IN4000007M9"]
+    },
+    {
+        "name": "News24 MP CG",
+        "category": "News",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN2100008VF_20260623T015515SQUARE.png",
+        "urls": ["https://jmp2.uk/stvp-IN2100008VF"]
+    },
+    {
+        "name": "News State BR JH",
+        "category": "News",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN300085JT_20260623T015403SQUARE.png",
+        "urls": ["https://jmp2.uk/stvp-IN300085JT"]
+    },
+    {
+        "name": "1st India News",
+        "category": "News",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://jiotvimages.cdn.jio.com/dare_images/images/First_India_News.png",
+        "urls": ["https://mumt03.tangotv.in/Dsly5z3H1STINDIANEWS/index.m3u8"]
+    },
+    {
+        "name": "Only Bharat",
+        "category": "News",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AMV_NETWORK/images/LOGO_HD/image.png",
+        "urls": ["https://mumt07.tangotv.in/zHjX9OFlONLYBHARAT/index.m3u8"]
+    },
+    {
+        "name": "News 21",
+        "category": "News",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://jiotvimages.cdn.jio.com/dare_images/images/News_21.png",
+        "urls": ["https://stream.ottlive.co.in/news21/index.m3u8"]
+    },
+    {
+        "name": "Dharma Live",
+        "category": "Devotional",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN30009003_20260623T014742SQUARE.png",
+        "urls": ["https://jmp2.uk/stvp-IN30009003"]
+    },
+    {
+        "name": "Anand Wari TV",
+        "category": "Devotional",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://papaji.freetvindia.com/media/channels/anandvari.png",
+        "urls": ["https://mumt03.tangotv.in/Dsly5z3HANANDWARITV/index.m3u8"]
+    },
+    {
+        "name": "Andy Haryana",
+        "category": "Music",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://i.imgur.com/rmCBD3e.png",
+        "urls": ["https://mumt03.tangotv.in/Dsly5z3HANDYHARYANA/index.m3u8"]
+    },
+    {
+        "name": "Hooray Kids",
+        "category": "Kids",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN4600009F9_20260623T015044SQUARE.png",
+        "urls": ["https://jmp2.uk/stvp-IN4600009F9"]
+    },
+    {
+        "name": "Foodxp",
+        "category": "Infotainment",
+        "language": "Hindi",
+        "tier": "FTA",
+        "logo_url": "https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/IN3000003QJ_20260623T014921SQUARE.png",
+        "urls": ["https://jmp2.uk/stvp-IN3000003QJ"]
     }
 ]
 
@@ -674,7 +841,7 @@ def known_channel_mismatch(name, url):
         'b17adfe543354fdd8d189b110617cddd', '/live/1161/', 'nellaiiptv.com/sdmedia', 'cricketgold'
     )):
         return True
-    if 'sonysab' in n and any(x in u for x in ('colors', 'colorsapac', 'zeetv', 'dangal', 'shemaroo')):
+    if ('sonysab' in n or 'sabtv' in n) and any(x in u for x in ('/sonyhd/', '38.96.178.205/sonyhd', 'sonyentertainment', 'setindia', '/fallback/', 'colors', 'colorsapac', 'zeetv', 'dangal', 'shemaroo')):
         return True
     return False
 
@@ -746,7 +913,7 @@ def map_category(raw_group, name):
         return "Devotional"
     if any(k in combined for k in ['business', 'bazaar', 'market', 'money', 'et now', 'cnbc', 'sensex']):
         return "Business"
-    if any(k in combined for k in ['discovery', 'history', 'nat geo', 'science', 'education', 'gyan', 'documentary']):
+    if any(k in combined for k in ['discovery', 'history', 'nat geo', 'science', 'education', 'gyan', 'documentary', 'infotainment']):
         return "Education"
     if any(k in combined for k in ['bhojpuri', 'punjabi', 'marathi', 'gujarati', 'bengali', 'tamil', 'telugu', 'kannada', 'malayalam', 'odia', 'assamese']):
         return "Regional"
@@ -756,17 +923,17 @@ def map_category(raw_group, name):
 def detect_language(name, raw_lang="Hindi"):
     n = (name or "").lower()
     rl = (raw_lang or "").strip()
-    if any(k in n for k in ['punjabi', 'ptc', 'apna punjab', 'pitaara']):
+    if any(k in n for k in ['punjabi', 'ptc', 'apna punjab', 'pitaara', 'dd punjabi', 'balle balle']):
         return "Punjabi"
     if any(k in n for k in ['bhojpuri', 'b4u bhojpuri', 'dabangg', 'ananya']):
         return "Bhojpuri"
-    if any(k in n for k in ['gujarat', 'gujarati', 'colors gujarati']):
+    if any(k in n for k in ['gujarat', 'gujarati', 'colors gujarati', 'abp asmita', 'cnbc bajar', 'vtv gujarati', 'sandesh news', 'dd girnar']):
         return "Gujarati"
-    if any(k in n for k in ['marathi', 'zee 24 taas', 'colors marathi', 'pravah']):
+    if any(k in n for k in ['marathi', 'zee 24 taas', 'colors marathi', 'pravah', 'abp majha', 'saam tv', 'lokshahi', 'dd sahyadri']):
         return "Marathi"
-    if any(k in n for k in ['bangla', 'bengali', 'zee 24 ghanta', 'jalsha', 'sony aath']):
+    if any(k in n for k in ['bangla', 'bengali', 'zee 24 ghanta', 'jalsha', 'sony aath', 'abp ananda', 'calcutta news', 'dd bangla']):
         return "Bengali"
-    if any(k in n for k in ['tamil', 'sun tv', 'jaya', 'polimer', 'star vijay']):
+    if any(k in n for k in ['tamil', 'sun tv', 'jaya', 'polimer', 'star vijay', 'puthiya', 'thanthi', 'kalaignar', 'dd podhigai']):
         return "Tamil"
     if any(k in n for k in [
         'telugu', 'etv cinema', 'etv plus', 'etv comedy', 'etv josh', 'etv life',
@@ -782,13 +949,13 @@ def detect_language(name, raw_lang="Hindi"):
         'chhaya chitram', 'pmc telugu', 'metro tv'
     ]):
         return "Telugu"
-    if any(k in n for k in ['kannada', 'udaya', 'colors kannada', 'suvarna']):
+    if any(k in n for k in ['kannada', 'udaya', 'colors kannada', 'suvarna', 'public tv', 'dd chandana']):
         return "Kannada"
-    if any(k in n for k in ['malayalam', 'asianet', 'surya', 'mazhavil']):
+    if any(k in n for k in ['malayalam', 'asianet', 'surya', 'mazhavil', 'kairali', 'manorama', '24 news', 'dd malayalam']):
         return "Malayalam"
-    if any(k in n for k in ['odia', 'oriya', 'sarthak', 'otv', 'kalinga', 'kanak']):
+    if any(k in n for k in ['odia', 'oriya', 'sarthak', 'otv', 'kalinga', 'kanak', 'dd odia', 'nandighosha']):
         return "Odia"
-    if any(k in n for k in ['assam', 'dy 365', 'prag', 'rang', 'rengoni']):
+    if any(k in n for k in ['assam', 'dy 365', 'dy365', 'prag', 'rang', 'rengoni', 'dd assam', 'dd north east']):
         return "Assamese"
     if any(k in n for k in ['urdu', 'ete', 'kashir', 'gulistan']):
         return "Urdu"
@@ -865,14 +1032,28 @@ def _fetch_bytes(url, timeout=5, byte_range='bytes=0-2048'):
         raise
 
 
-def _check_media_playlist(child_text, child_final_url, timeout=5):
+INDIA_GEO_ALLOW_HOSTS = (
+    "tangotv.in", "streamready.in", "pishow.tv", "prasarbharati",
+    "akamaized.net", "amagi.tv", "cloudfront.net", "smartplaytv.in",
+    "shemaroo.com", "intoday.in", "abplive", "amml.in", "legitpro.co.in",
+    "runn.tv", "jiotv", "sonyliv", "zee5", "yupptv", "sunnxt", "jmp2.uk",
+    "tv9bharatvarsh", "ndtv", "vidcdn", "wiseplayout.com"
+)
+
+
+def is_india_geo_host(url: str) -> bool:
+    u = (url or "").lower()
+    return any(h in u for h in INDIA_GEO_ALLOW_HOSTS)
+
+
+def _check_media_playlist(child_text, child_final_url, timeout=7.0):
     if '#EXTM3U' not in child_text[:128].upper():
-        return False
+        return "DEAD"
 
     # Reject hardware-DRM gated playlists (Widevine / FairPlay / PlayReady / SAMPLE-AES)
     upper_text = child_text.upper()
     if 'SAMPLE-AES' in upper_text or 'WIDEVINE' in upper_text or 'PLAYREADY' in upper_text or 'COM.APPLE.FPS' in upper_text:
-        return False
+        return "DEAD"
 
     is_aes128 = 'METHOD=AES-128' in upper_text
     if is_aes128:
@@ -883,9 +1064,13 @@ def _check_media_playlist(child_text, child_final_url, timeout=5):
                 try:
                     kbytes, _ = _fetch_bytes(key_url, timeout=timeout, byte_range=None)
                     if len(kbytes) < 16 or kbytes.lstrip().startswith((b'<', b'{')):
-                        return False
+                        return "DEAD"
+                except urllib.error.HTTPError as e:
+                    if e.code in (403, 429, 451):
+                        return "GEO_BLOCKED"
+                    return "DEAD"
                 except Exception:
-                    return False
+                    return "GEO_BLOCKED" if is_india_geo_host(key_url) else "DEAD"
 
     # Check fMP4 init segment if present, otherwise first media segment
     map_match = re.search(r'#EXT-X-MAP:[^\r\n]*URI="([^"]+)"', child_text, re.I)
@@ -893,51 +1078,93 @@ def _check_media_playlist(child_text, child_final_url, timeout=5):
                     if line.strip() and not line.startswith('#')), None)
     probe_rel = map_match.group(1).strip() if map_match else segment
     if not probe_rel:
-        return '#EXTINF:' in child_text and '#EXT-X-TARGETDURATION:' in child_text
+        return "OK" if ('#EXTINF:' in child_text and '#EXT-X-TARGETDURATION:' in child_text) else "DEAD"
 
     media_url = urljoin(child_final_url, probe_rel)
     sample, _ = _fetch_bytes(media_url, timeout=timeout, byte_range='bytes=0-2048')
     if not sample or len(sample) < 8:
-        return False
+        return "DEAD"
     lead = sample.lstrip().lower()
     if lead.startswith((b'<html', b'<!doc', b'<?xml', b'{')):
-        return False
+        return "DEAD"
 
     if is_aes128:
-        return len(sample) >= 188
+        return "OK" if len(sample) >= 188 else "DEAD"
     if map_match or sample[4:8] in (b'ftyp', b'styp', b'moof', b'sidx', b'mdat'):
-        return True
+        return "OK"
     if len(sample) >= 188 and sample[0] == 0x47:
-        return True
+        return "OK"
     # ADTS AAC or ID3 audio-only streams
     if len(sample) >= 4 and ((sample[0] == 0xFF and (sample[1] & 0xF0) == 0xF0) or sample[:3] == b'ID3'):
-        return True
-    return len(sample) >= 512 and b'\x47' in sample[:200]
+        return "OK"
+    return "OK" if (len(sample) >= 512 and b'\x47' in sample[:200]) else "DEAD"
 
 
-def test_stream_health(url, timeout=4.5):
-    """Verify reachable HLS playlist, rejecting DRM/HTML pages while supporting AES-128 & fMP4."""
-    try:
-        text, final_url = _fetch_text(url, timeout=timeout)
-        if '#EXTM3U' not in text[:128].upper():
-            return False
+def _probe_stream_once(url, timeout=7.0):
+    text, final_url = _fetch_text(url, timeout=timeout)
+    if '#EXTM3U' not in text[:128].upper():
+        return "DEAD"
 
-        if '#EXT-X-STREAM-INF' in text:
-            variants = [line.strip() for line in text.splitlines()
-                        if line.strip() and not line.startswith('#')]
-            for variant in variants[:2]:
-                try:
-                    child_url = urljoin(final_url, variant)
-                    child_text, child_final_url = _fetch_text(child_url, timeout=timeout)
-                    if _check_media_playlist(child_text, child_final_url, timeout=timeout):
-                        return True
-                except Exception:
-                    continue
-            return False
+    if '#EXT-X-STREAM-INF' in text:
+        variants = [line.strip() for line in text.splitlines()
+                    if line.strip() and not line.startswith('#')]
+        last_status = "DEAD"
+        for variant in variants[:2]:
+            child_url = urljoin(final_url, variant)
+            try:
+                child_text, child_final_url = _fetch_text(child_url, timeout=timeout)
+                st = _check_media_playlist(child_text, child_final_url, timeout=timeout)
+                if st == "OK":
+                    return "OK"
+                if st == "GEO_BLOCKED":
+                    last_status = "GEO_BLOCKED"
+            except urllib.error.HTTPError as e:
+                if e.code in (403, 429, 451):
+                    last_status = "GEO_BLOCKED"
+            except Exception as e:
+                if is_india_geo_host(child_url) and isinstance(e, (TimeoutError, urllib.error.URLError)):
+                    last_status = "GEO_BLOCKED"
+        return last_status
 
-        return _check_media_playlist(text, final_url, timeout=timeout)
-    except Exception:
-        return False
+    return _check_media_playlist(text, final_url, timeout=timeout)
+
+
+def probe_stream_status(url, timeout=7.0, retries=1):
+    """Probe HLS stream returning 'OK', 'GEO_BLOCKED', or 'DEAD' with 1 retry on slow handshakes."""
+    attempts = 1 + max(0, int(retries))
+    last_status = "DEAD"
+    for attempt in range(attempts):
+        try:
+            st = _probe_stream_once(url, timeout=timeout)
+            if st == "OK":
+                return "OK"
+            if st == "GEO_BLOCKED":
+                return "GEO_BLOCKED"
+            last_status = st
+            break
+        except urllib.error.HTTPError as e:
+            if e.code in (403, 429, 451):
+                return "GEO_BLOCKED"
+            if e.code in (404, 410):
+                return "DEAD"
+            last_status = "DEAD"
+        except Exception as e:
+            err_s = str(e).lower()
+            is_transient = isinstance(e, TimeoutError) or 'timed out' in err_s or 'reset' in err_s or 'eof' in err_s
+            if is_india_geo_host(url) and is_transient:
+                last_status = "GEO_BLOCKED"
+            else:
+                last_status = "DEAD"
+            if attempt + 1 < attempts and is_transient:
+                time.sleep(0.35)
+                continue
+            break
+    return last_status
+
+
+def test_stream_health(url, timeout=7.0):
+    """Verify reachable HLS playlist cleanly (boolean wrapper around probe_stream_status)."""
+    return probe_stream_status(url, timeout=timeout, retries=1) == "OK"
 
 
 def fetch_url_text(url, timeout=12):
@@ -1015,7 +1242,8 @@ def parse_m3u(m3u_text, default_lang="Hindi", is_global_category=False):
                         "logo": cur_logo,
                         "group": cur_group,
                         "lang": cur_lang,
-                        "url": stream_url
+                        "url": stream_url,
+                        "is_indian_source": not is_global_category
                     })
             cur_id, cur_name, cur_logo, cur_group, cur_lang = '', '', '', '', default_lang
 
@@ -1102,13 +1330,14 @@ def fetch_iptv_org_api_items():
             "group": raw_group,
             "lang": mapped_lang,
             "url": surl,
+            "is_indian_source": True
         })
 
     print(f"[*] Extracted {len(items)} Indian & regional items (country=IN + c/IN broadcast_area + regional langs) from iptv-org API.")
     return items, logo_by_cid
 
 
-def build_bharat_tv_channels(verify_streams=True, max_workers=40):
+def build_bharat_tv_channels(verify_streams=True, max_workers=50):
     all_raw_items = []
 
     # Fetch M3U playlists and iptv-org JSON API in parallel for maximum channel yield & speed
@@ -1122,7 +1351,7 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
     with ThreadPoolExecutor(max_workers=12) as ex:
         api_future = ex.submit(fetch_iptv_org_api_items)
         m3u_futures = {
-            ex.submit(fetch_url_text, url, 12): (url, lang, is_global)
+            ex.submit(fetch_url_text, url, 14): (url, lang, is_global)
             for (url, lang, is_global) in fetch_jobs
         }
         api_items, logo_by_cid = api_future.result()
@@ -1147,6 +1376,7 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
             continue
         base_cid = (item.get('raw_id') or '').split('@')[0]
         best_logo = item['logo'] or (logo_by_cid.get(base_cid, '') if base_cid else '')
+        is_indian_origin = bool(item.get('is_indian_source', True))
         if key not in grouped:
             category = map_category(item['group'], item['name'])
             lang = detect_language(item['name'], item['lang'])
@@ -1157,9 +1387,13 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
                 "language": lang,
                 "tier": classify_tier(item['name']),
                 "logo_url": best_logo,
-                "urls": [item['url']]
+                "urls": [item['url']],
+                "is_indian_origin": is_indian_origin,
+                "is_core_seed": False
             }
         else:
+            if is_indian_origin:
+                grouped[key]["is_indian_origin"] = True
             detected_lang = detect_language(item['name'], item['lang'])
             if grouped[key].get("language") in ("", "Hindi") and detected_lang not in ("", "Hindi"):
                 grouped[key]["language"] = detected_lang
@@ -1184,6 +1418,8 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
             grouped[sk]["tier"] = tier
             grouped[sk]["category"] = seed["category"]
             grouped[sk]["language"] = seed["language"]
+            grouped[sk]["is_indian_origin"] = True
+            grouped[sk]["is_core_seed"] = True
         else:
             grouped[sk] = {
                 "id": f"ch_{sk}",
@@ -1192,7 +1428,9 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
                 "language": seed["language"],
                 "tier": tier,
                 "logo_url": seed["logo_url"],
-                "urls": list(seed["urls"])
+                "urls": list(seed["urls"]),
+                "is_indian_origin": True,
+                "is_core_seed": True
             }
 
     # Prune generic placeholder URLs claimed by 3+ distinct channels BEFORE probing
@@ -1222,72 +1460,90 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
     verified_channels = []
     if verify_streams:
         unique_urls = list(dict.fromkeys(u for ch in unique_channels for u in ch['urls']))
-        print(f"\n[*] Probing {len(unique_urls)} unique candidate URLs across {len(unique_channels)} channels ({max_workers} threads)...")
+        print(f"\n[*] Probing {len(unique_urls)} unique candidate URLs across {len(unique_channels)} channels ({max_workers} threads, 7.0s + retry)...")
 
         alive_set = set()
+        geo_blocked_set = set()
         with ThreadPoolExecutor(max_workers=max_workers) as executor:
-            future_to_url = {executor.submit(test_stream_health, u): u for u in unique_urls}
+            future_to_url = {executor.submit(probe_stream_status, u, 7.0, 1): u for u in unique_urls}
             done_count = 0
             for future in as_completed(future_to_url):
                 u = future_to_url[future]
                 done_count += 1
                 try:
-                    if future.result():
+                    st = future.result()
+                    if st == "OK":
                         alive_set.add(u)
+                    elif st == "GEO_BLOCKED":
+                        geo_blocked_set.add(u)
                 except Exception:
                     pass
                 if done_count % 200 == 0 or done_count == len(unique_urls):
-                    print(f"    Verified {done_count}/{len(unique_urls)} URLs (Active: {len(alive_set)})")
+                    print(f"    Verified {done_count}/{len(unique_urls)} URLs (Active OK: {len(alive_set)}, Geo-Blocked: {len(geo_blocked_set)})")
 
         # Enforce 3+ sharing check after probe as well
+        keep_url_pool = alive_set | geo_blocked_set
         alive_url_to_channels = {}
         for ch in unique_channels:
             ck = canonical_channel_key(ch['name'], ch.get('id', ''))
             for u in ch['urls']:
-                if u in alive_set and not known_channel_mismatch(ch['name'], u):
+                if u in keep_url_pool and not known_channel_mismatch(ch['name'], u):
                     alive_url_to_channels.setdefault(u, set()).add(ck)
 
         shared_3plus = {u for u, keys in alive_url_to_channels.items() if len(keys) >= 3}
         if shared_3plus:
-            print(f"[!] Pruning {len(shared_3plus)} active stream URLs claimed by 3+ channels.")
+            print(f"[!] Pruning {len(shared_3plus)} active/geo stream URLs claimed by 3+ channels.")
 
         ch_num = 1
         for ch in unique_channels:
-            active_urls = [
+            ok_urls = [
                 u for u in ch['urls']
                 if u in alive_set and u not in shared_3plus and not known_channel_mismatch(ch['name'], u)
             ]
-            if active_urls:
-                primary = active_urls[0]
-                fallbacks = []
-                seen_fb = {primary}
-                for u in active_urls[1:]:
-                    if u not in seen_fb:
-                        fallbacks.append(u)
-                        seen_fb.add(u)
-                    if len(fallbacks) >= 4:
-                        break
+            geo_urls = [
+                u for u in ch['urls']
+                if u in geo_blocked_set and u not in shared_3plus and not known_channel_mismatch(ch['name'], u)
+            ]
+            # Preserve GEO_BLOCKED feeds only for Indian-origin / non-foreign channels; keep CORE_SEEDS resilient
+            allow_geo_rescue = (ch.get("is_core_seed") or (ch.get("is_indian_origin") and not is_channel_foreign(ch['name'])))
+            rescued_geo = (not ok_urls) and allow_geo_rescue and bool(geo_urls)
 
-                tier = ch.get("tier")
-                if tier not in ("FTA", "PAID"):
-                    tier = classify_tier(ch["name"])
-                if tier not in ("FTA", "PAID"):
-                    tier = "FTA"
+            chosen_pool = ok_urls + (geo_urls if allow_geo_rescue else [])
+            if not chosen_pool:
+                continue
 
-                verified_channels.append({
-                    "ch_no": ch_num,
-                    "id": ch['id'],
-                    "name": ch['name'],
-                    "category": ch['category'],
-                    "language": ch['language'],
-                    "tier": tier,
-                    "logo_url": ch['logo_url'],
-                    "url": primary,
-                    "fallback_urls": fallbacks,
-                    "streams": [{"name": f"Server {i+1}", "url": u} for i, u in enumerate([primary] + fallbacks)],
-                    "quality": "1080p FHD"
-                })
-                ch_num += 1
+            primary = chosen_pool[0]
+            fallbacks = []
+            seen_fb = {primary}
+            for u in chosen_pool[1:]:
+                if u not in seen_fb:
+                    fallbacks.append(u)
+                    seen_fb.add(u)
+                if len(fallbacks) >= 4:
+                    break
+
+            tier = ch.get("tier")
+            if tier not in ("FTA", "PAID"):
+                tier = classify_tier(ch["name"])
+            if tier not in ("FTA", "PAID"):
+                tier = "FTA"
+
+            verified_channels.append({
+                "ch_no": ch_num,
+                "id": ch['id'],
+                "name": ch['name'],
+                "category": ch['category'],
+                "language": ch['language'],
+                "tier": tier,
+                "logo_url": ch['logo_url'],
+                "url": primary,
+                "fallback_urls": fallbacks,
+                "streams": [{"name": f"Server {i+1}", "url": u} for i, u in enumerate([primary] + fallbacks)],
+                "quality": "1080p FHD",
+                "region_check": "IN_DEVICE_VERIFY" if rescued_geo else "VERIFIED",
+                "geo_blocked": bool(rescued_geo)
+            })
+            ch_num += 1
     else:
         ch_num = 1
         for ch in unique_channels:
@@ -1307,7 +1563,9 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
                     "url": primary,
                     "fallback_urls": fallbacks,
                     "streams": [{"name": f"Server {i+1}", "url": u} for i, u in enumerate([primary] + fallbacks)],
-                    "quality": "1080p FHD"
+                    "quality": "1080p FHD",
+                    "region_check": "VERIFIED",
+                    "geo_blocked": False
                 })
                 ch_num += 1
 
@@ -1316,11 +1574,16 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
             f"Only {len(verified_channels)} channels passed verification (<100 safety threshold); preserving existing catalogue."
         )
 
+    geo_rescued_count = sum(1 for c in verified_channels if c.get("geo_blocked"))
+    verified_ok_count = len(verified_channels) - geo_rescued_count
+
     output_data = {
         "app": "Bharat TV",
         "version": 1,
         "updated_at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         "total_channels": len(verified_channels),
+        "verified_ok_channels": verified_ok_count,
+        "geo_rescued_channels": geo_rescued_count,
         "fta_channels": sum(1 for c in verified_channels if c.get("tier") == "FTA"),
         "paid_channels": sum(1 for c in verified_channels if c.get("tier") == "PAID"),
         "channels": verified_channels
@@ -1332,7 +1595,7 @@ def build_bharat_tv_channels(verify_streams=True, max_workers=40):
         json.dump(output_data, f, indent=2, ensure_ascii=False)
         f.write("\n")
     os.replace(tmp_json, out_json)
-    print(f"\n[+] Generated {out_json} successfully with {len(verified_channels)} verified channels (FTA: {output_data['fta_channels']}, PAID: {output_data['paid_channels']})!")
+    print(f"\n[+] Generated {out_json} successfully with {len(verified_channels)} channels (OK: {verified_ok_count}, Geo-Rescued: {geo_rescued_count}, FTA: {output_data['fta_channels']}, PAID: {output_data['paid_channels']})!")
 
     out_m3u = "channels.m3u"
     tmp_m3u = out_m3u + ".tmp"
